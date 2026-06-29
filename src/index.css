@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Great+Vibes&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-script: "Great Vibes", cursive;
+  --font-sans: "Inter", sans-serif;
+  --font-arabic-logo: "Aref Ruqaa", serif;
+  
+  --color-brand-brown: #573720;
+  --color-brand-light: #fef9f0;
+  --color-brand-accent: #6f472d;
+  --color-brand-dark: #2d1f16;
+  --color-brand-card: #f8efda;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-brand-light);
+  color: var(--color-brand-dark);
+}
