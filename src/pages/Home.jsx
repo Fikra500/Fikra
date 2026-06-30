@@ -97,11 +97,11 @@ function Home() {
 
                 <div className="mt-auto flex justify-between items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
                   <div className="text-center w-1/2 border-l border-[#e6dac3]">
-                    <span className="block font-bold text-brand-dark mb-1">*الوزن</span>
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الوزن</span></span>
                     <span className="text-brand-accent font-medium">65 جرام</span>
                   </div>
                   <div className="text-center w-1/2">
-                    <span className="block font-bold text-brand-dark mb-1">*الفئة</span>
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الفئة</span></span>
                     <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
                   </div>
                 </div>
@@ -124,11 +124,11 @@ function Home() {
 
                 <div className="mt-auto flex justify-between items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
                   <div className="text-center w-1/2 border-l border-[#e6dac3]">
-                    <span className="block font-bold text-brand-dark mb-1">*الوزن</span>
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الوزن</span></span>
                     <span className="text-brand-accent font-medium">65 جرام</span>
                   </div>
                   <div className="text-center w-1/2">
-                    <span className="block font-bold text-brand-dark mb-1">*الفئة</span>
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الفئة</span></span>
                     <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
                   </div>
                 </div>
@@ -151,11 +151,11 @@ function Home() {
 
                 <div className="mt-auto flex justify-between items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
                   <div className="text-center w-1/2 border-l border-[#e6dac3]">
-                    <span className="block font-bold text-brand-dark mb-1">*الوزن</span>
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الوزن</span></span>
                     <span className="text-brand-accent font-medium">65 جرام</span>
                   </div>
                   <div className="text-center w-1/2">
-                    <span className="block font-bold text-brand-dark mb-1">*الفئة</span>
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الفئة</span></span>
                     <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
                   </div>
                 </div>
@@ -177,11 +177,118 @@ function Home() {
 
                 <div className="mt-auto flex justify-between items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
                   <div className="text-center w-1/2 border-l border-[#e6dac3]">
-                    <span className="block font-bold text-brand-dark mb-1">*الوزن</span>
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الوزن</span></span>
                     <span className="text-brand-accent font-medium">50 جرام</span>
                   </div>
                   <div className="text-center w-1/2">
-                    <span className="block font-bold text-brand-dark mb-1">*الفئة</span>
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الفئة</span></span>
+                    <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        {/* Brand Nojoom */}
+        <div className="w-full max-w-6xl px-6 mb-8 mt-12">
+          <div className="flex items-center gap-4 mb-8">
+            <h3 className="text-3xl font-bold text-brand-light border-b-2 border-brand-accent pb-2" style={{ fontFamily: 'var(--font-arabic-logo)' }}>نجوم</h3>
+            <div className="h-[2px] bg-brand-light/20 flex-grow rounded-full"></div>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-6 max-w-3xl mx-auto">
+            
+            {/* Card 2 */}
+            <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl">
+              <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2">
+                <img src={nojoomProduct2} alt="Nojoom Product 2" className="w-full h-full object-contain rounded-xl" />
+              </div>
+              <div className="p-5 flex flex-col justify-center border-t border-[#e6dac3] bg-brand-card" dir="rtl">
+                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>بسكويت سندوتش محشو كريمة فانيليا</h3>
+                
+                <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
+                  <p className="flex items-center gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> عدد 6 قطع في الباكو</p>
+                </div>
+
+                <div className="flex justify-center items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
+                  <div className="text-center w-full">
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الفئة</span></span>
+                    <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Card 1 */}
+            <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl">
+              <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2">
+                <img src={nojoomProduct1} alt="Nojoom Product 1" className="w-full h-full object-contain rounded-xl" />
+              </div>
+              <div className="p-5 flex flex-col justify-center border-t border-[#e6dac3] bg-brand-card" dir="rtl">
+                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>بسكويت سندوتش محشو كريمة شوكلاته</h3>
+                
+                <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
+                  <p className="flex items-center gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> عدد 6 قطع في الباكو</p>
+                </div>
+
+                <div className="flex justify-center items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
+                  <div className="text-center w-full">
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الفئة</span></span>
+                    <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        {/* Brand Qamar */}
+        <div className="w-full max-w-6xl px-6 mb-8 mt-12">
+          <div className="flex items-center gap-4 mb-8">
+            <h3 className="text-3xl font-bold text-brand-light border-b-2 border-brand-accent pb-2" style={{ fontFamily: 'var(--font-arabic-logo)' }}>معمول قمر</h3>
+            <div className="h-[2px] bg-brand-light/20 flex-grow rounded-full"></div>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-6 max-w-3xl mx-auto">
+            {/* Card 3 */}
+            <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl flex flex-col h-full">
+              <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2 flex-shrink-0">
+                <img src={qamarProduct3} alt="Qamar Product 3" className="w-full h-full object-contain rounded-xl" />
+              </div>
+              <div className="p-5 flex flex-col flex-grow border-t border-[#e6dac3] bg-brand-card" dir="rtl">
+                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>معمول ساده بالتمر</h3>
+                
+                <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">قطعة واحدة كفيلة تسد جوعك وتسندك في يومك</span></p>
+                </div>
+
+                <div className="mt-auto flex justify-center items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
+                  <div className="text-center w-full">
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الفئة</span></span>
+                    <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Card 4 */}
+            <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl flex flex-col h-full">
+              <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2 flex-shrink-0">
+                <img src={qamarProduct4} alt="Qamar Product 4" className="w-full h-full object-contain rounded-xl" />
+              </div>
+              <div className="p-5 flex flex-col flex-grow border-t border-[#e6dac3] bg-brand-card" dir="rtl">
+                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>ومعمول كاكاو بالتمر</h3>
+                
+                <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">قطعة واحدة كفيلة تسد جوعك وتسندك في يومك</span></p>
+                </div>
+
+                <div className="mt-auto flex justify-center items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
+                  <div className="text-center w-full">
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الفئة</span></span>
                     <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
                   </div>
                 </div>
@@ -200,26 +307,26 @@ function Home() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-6">
             
-            {/* Card 1 */}
+            {/* Card 3 */}
             <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl">
               <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2">
-                <img src={nunuProduct1} alt="NuNu Product 1" className="w-full h-full object-contain rounded-xl" />
+                <img src={nunuProduct3} alt="NuNu Product 3" className="w-full h-full object-contain rounded-xl" />
               </div>
               <div className="p-5 flex flex-col justify-center border-t border-[#e6dac3] bg-brand-card" dir="rtl">
-                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>بسكويت باللوتس</h3>
+                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>بسكويت سادة</h3>
                 
                 <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">بسكويت من دقيق الحبة الكاملة</span></p>
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">مفيد لصحتك وصحة اولادك</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">بسكويت من دقيق الحبة الكاملة</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">مفيد لصحتك وصحة اولادك</span></p>
                 </div>
 
                 <div className="flex justify-between items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[14px]">
                   <div className="text-center w-1/2 border-l border-[#e6dac3] px-1">
-                    <span className="block font-bold text-brand-dark mb-1">*الوزن</span>
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الوزن</span></span>
                     <span className="text-brand-accent font-medium">55 جرام تقريبا</span>
                   </div>
                   <div className="text-center w-1/2 px-1">
-                    <span className="block font-bold text-brand-dark mb-1">*الفئة</span>
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الفئة</span></span>
                     <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
                   </div>
                 </div>
@@ -235,43 +342,43 @@ function Home() {
                 <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>بسكويت بالكاكاو</h3>
                 
                 <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">بسكويت من دقيق الحبة الكاملة</span></p>
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">مفيد لصحتك وصحة اولادك</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">بسكويت من دقيق الحبة الكاملة</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">مفيد لصحتك وصحة اولادك</span></p>
                 </div>
 
                 <div className="flex justify-between items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[14px]">
                   <div className="text-center w-1/2 border-l border-[#e6dac3] px-1">
-                    <span className="block font-bold text-brand-dark mb-1">*الوزن</span>
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الوزن</span></span>
                     <span className="text-brand-accent font-medium">55 جرام تقريبا</span>
                   </div>
                   <div className="text-center w-1/2 px-1">
-                    <span className="block font-bold text-brand-dark mb-1">*الفئة</span>
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الفئة</span></span>
                     <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
                   </div>
                 </div>
               </div>
             </div>
 
-            {/* Card 3 */}
+            {/* Card 1 */}
             <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl">
               <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2">
-                <img src={nunuProduct3} alt="NuNu Product 3" className="w-full h-full object-contain rounded-xl" />
+                <img src={nunuProduct1} alt="NuNu Product 1" className="w-full h-full object-contain rounded-xl" />
               </div>
               <div className="p-5 flex flex-col justify-center border-t border-[#e6dac3] bg-brand-card" dir="rtl">
-                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>بسكويت سادة</h3>
+                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>بسكويت باللوتس</h3>
                 
                 <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">بسكويت من دقيق الحبة الكاملة</span></p>
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">مفيد لصحتك وصحة اولادك</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">بسكويت من دقيق الحبة الكاملة</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">مفيد لصحتك وصحة اولادك</span></p>
                 </div>
 
                 <div className="flex justify-between items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[14px]">
                   <div className="text-center w-1/2 border-l border-[#e6dac3] px-1">
-                    <span className="block font-bold text-brand-dark mb-1">*الوزن</span>
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الوزن</span></span>
                     <span className="text-brand-accent font-medium">55 جرام تقريبا</span>
                   </div>
                   <div className="text-center w-1/2 px-1">
-                    <span className="block font-bold text-brand-dark mb-1">*الفئة</span>
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الفئة</span></span>
                     <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
                   </div>
                 </div>
@@ -281,35 +388,31 @@ function Home() {
           </div>
         </div>
 
-        {/* Brand Morjan */}
+        {/* Brand Qamar */}
         <div className="w-full max-w-6xl px-6 mb-8 mt-12">
           <div className="flex items-center gap-4 mb-8">
-            <h3 className="text-3xl font-bold text-brand-light border-b-2 border-brand-accent pb-2" style={{ fontFamily: 'var(--font-arabic-logo)' }}>مرجان</h3>
+            <h3 className="text-3xl font-bold text-brand-light border-b-2 border-brand-accent pb-2" style={{ fontFamily: 'var(--font-arabic-logo)' }}>لب قمر</h3>
             <div className="h-[2px] bg-brand-light/20 flex-grow rounded-full"></div>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6 mb-6">
             
             {/* Card 1 */}
             <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl flex flex-col h-full">
               <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2 flex-shrink-0">
-                <img src={morjanProduct1} alt="Morjan Product 1" className="w-full h-full object-contain rounded-xl" />
+                <img src={qamarProduct1} alt="Qamar Product 1" className="w-full h-full object-contain rounded-xl" />
               </div>
               <div className="p-5 flex flex-col flex-grow border-t border-[#e6dac3] bg-brand-card" dir="rtl">
-                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>بسكويت سادة</h3>
+                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>لب سوبر</h3>
                 
                 <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">افتح كيس مرجان واكسب نقدية كتير</span></p>
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">عرض كشكول في كل كرتونة وكراسة في كل كيس</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">متاح كرتونة 6*12 كيس</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">متاح كرتونة 6*24 كيس + عرض 2 كشكول داخل الكرتونة وكراسة داخل كل كيس 24 قطعة</span></p>
                 </div>
 
-                <div className="mt-auto flex justify-between items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
-                  <div className="text-center w-1/2 border-l border-[#e6dac3]">
-                    <span className="block font-bold text-brand-dark mb-1">*الوزن</span>
-                    <span className="text-brand-accent font-medium">60 جرام</span>
-                  </div>
-                  <div className="text-center w-1/2">
-                    <span className="block font-bold text-brand-dark mb-1">*الفئة</span>
+                <div className="mt-auto flex justify-center items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
+                  <div className="text-center w-full">
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الفئة</span></span>
                     <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
                   </div>
                 </div>
@@ -319,49 +422,87 @@ function Home() {
             {/* Card 2 */}
             <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl flex flex-col h-full">
               <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2 flex-shrink-0">
-                <img src={morjanProduct2} alt="Morjan Product 2" className="w-full h-full object-contain rounded-xl" />
+                <img src={qamarProduct2} alt="Qamar Product 2" className="w-full h-full object-contain rounded-xl" />
               </div>
               <div className="p-5 flex flex-col flex-grow border-t border-[#e6dac3] bg-brand-card" dir="rtl">
-                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>بسكويت لوتس</h3>
+                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>لب عباد</h3>
                 
                 <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">افتح كيس مرجان واكسب نقدية كتير</span></p>
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">عرض كشكول في كل كرتونة وكراسة في كل كيس</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">متاح كرتونة 6*12 كيس</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">متاح كرتونة 6*24 كيس + عرض 2 كشكول داخل الكرتونة وكراسة داخل كل كيس 24 قطعة</span></p>
                 </div>
 
-                <div className="mt-auto flex justify-between items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
-                  <div className="text-center w-1/2 border-l border-[#e6dac3]">
-                    <span className="block font-bold text-brand-dark mb-1">*الوزن</span>
-                    <span className="text-brand-accent font-medium">60 جرام</span>
-                  </div>
-                  <div className="text-center w-1/2">
-                    <span className="block font-bold text-brand-dark mb-1">*الفئة</span>
+                <div className="mt-auto flex justify-center items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
+                  <div className="text-center w-full">
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الفئة</span></span>
                     <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
                   </div>
                 </div>
               </div>
             </div>
 
-            {/* Card 3 */}
+            {/* Card 5 */}
             <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl flex flex-col h-full">
               <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2 flex-shrink-0">
-                <img src={morjanProduct3} alt="Morjan Product 3" className="w-full h-full object-contain rounded-xl" />
+                <img src={qamarProduct5} alt="Qamar Product 5" className="w-full h-full object-contain rounded-xl" />
               </div>
               <div className="p-5 flex flex-col flex-grow border-t border-[#e6dac3] bg-brand-card" dir="rtl">
-                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>بسكويت كاكاو</h3>
+                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>لب سوبر بالجبنه</h3>
                 
                 <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">افتح كيس مرجان واكسب نقدية كتير</span></p>
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">عرض كشكول في كل كرتونة وكراسة في كل كيس</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">متاح كرتونة 6*12 كيس</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">متاح كرتونة 6*24 كيس + عرض 2 كشكول داخل الكرتونة وكراسة داخل كل كيس 24 قطعة</span></p>
                 </div>
 
-                <div className="mt-auto flex justify-between items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
-                  <div className="text-center w-1/2 border-l border-[#e6dac3]">
-                    <span className="block font-bold text-brand-dark mb-1">*الوزن</span>
-                    <span className="text-brand-accent font-medium">60 جرام</span>
+                <div className="mt-auto flex justify-center items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
+                  <div className="text-center w-full">
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الفئة</span></span>
+                    <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
                   </div>
-                  <div className="text-center w-1/2">
-                    <span className="block font-bold text-brand-dark mb-1">*الفئة</span>
+                </div>
+              </div>
+            </div>
+
+            {/* Card 6 */}
+            <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl flex flex-col h-full">
+              <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2 flex-shrink-0">
+                <img src={qamarProduct6} alt="Qamar Product 6" className="w-full h-full object-contain rounded-xl" />
+              </div>
+              <div className="p-5 flex flex-col flex-grow border-t border-[#e6dac3] bg-brand-card" dir="rtl">
+                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>لب سوبر بالكاتشب</h3>
+                
+                <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">متاح كرتونة 6*12 كيس</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">متاح كرتونة 6*24 كيس + عرض 2 كشكول داخل الكرتونة وكراسة داخل كل كيس 24 قطعة</span></p>
+                </div>
+
+                <div className="mt-auto flex justify-center items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
+                  <div className="text-center w-full">
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الفئة</span></span>
+                    <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+          <div className="grid grid-cols-1 gap-3 sm:gap-6 max-w-sm mx-auto">
+            {/* Card 7 */}
+            <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl flex flex-col h-full">
+              <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2 flex-shrink-0">
+                <img src={qamarProduct7} alt="Qamar Product 7" className="w-full h-full object-contain rounded-xl" />
+              </div>
+              <div className="p-5 flex flex-col flex-grow border-t border-[#e6dac3] bg-brand-card" dir="rtl">
+                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>لب سوبر شطه وليمون</h3>
+                
+                <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">متاح كرتونة 6*12 كيس</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">متاح كرتونة 6*24 كيس + عرض 2 كشكول داخل الكرتونة وكراسة داخل كل كيس 24 قطعة</span></p>
+                </div>
+
+                <div className="mt-auto flex justify-center items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
+                  <div className="text-center w-full">
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الفئة</span></span>
                     <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
                   </div>
                 </div>
@@ -380,32 +521,6 @@ function Home() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-6">
             
-            {/* Card 1 */}
-            <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl flex flex-col h-full">
-              <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2 flex-shrink-0">
-                <img src={quloobProduct1} alt="Quloob Product 1" className="w-full h-full object-contain rounded-xl" />
-              </div>
-              <div className="p-5 flex flex-col flex-grow border-t border-[#e6dac3] bg-brand-card" dir="rtl">
-                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>بسكويت لوتس</h3>
-                
-                <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">افتح كيس قلوب واكسب نقدية كتير</span></p>
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">عرض كشكول في كل كرتونة وكراسة في كل كيس</span></p>
-                </div>
-
-                <div className="mt-auto flex justify-between items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
-                  <div className="text-center w-1/2 border-l border-[#e6dac3]">
-                    <span className="block font-bold text-brand-dark mb-1">*الوزن</span>
-                    <span className="text-brand-accent font-medium">60 جرام</span>
-                  </div>
-                  <div className="text-center w-1/2">
-                    <span className="block font-bold text-brand-dark mb-1">*الفئة</span>
-                    <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
             {/* Card 2 */}
             <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl flex flex-col h-full">
               <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2 flex-shrink-0">
@@ -415,17 +530,17 @@ function Home() {
                 <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>بسكويت سادة</h3>
                 
                 <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">افتح كيس قلوب واكسب نقدية كتير</span></p>
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">عرض كشكول في كل كرتونة وكراسة في كل كيس</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">افتح كيس قلوب واكسب نقدية كتير</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">عرض كشكول في كل كرتونة وكراسة في كل كيس</span></p>
                 </div>
 
                 <div className="mt-auto flex justify-between items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
                   <div className="text-center w-1/2 border-l border-[#e6dac3]">
-                    <span className="block font-bold text-brand-dark mb-1">*الوزن</span>
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الوزن</span></span>
                     <span className="text-brand-accent font-medium">60 جرام</span>
                   </div>
                   <div className="text-center w-1/2">
-                    <span className="block font-bold text-brand-dark mb-1">*الفئة</span>
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الفئة</span></span>
                     <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
                   </div>
                 </div>
@@ -441,184 +556,43 @@ function Home() {
                 <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>بسكويت كاكاو</h3>
                 
                 <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">افتح كيس قلوب واكسب نقدية كتير</span></p>
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">عرض كشكول في كل كرتونة وكراسة في كل كيس</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">افتح كيس قلوب واكسب نقدية كتير</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">عرض كشكول في كل كرتونة وكراسة في كل كيس</span></p>
                 </div>
 
                 <div className="mt-auto flex justify-between items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
                   <div className="text-center w-1/2 border-l border-[#e6dac3]">
-                    <span className="block font-bold text-brand-dark mb-1">*الوزن</span>
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الوزن</span></span>
                     <span className="text-brand-accent font-medium">60 جرام</span>
                   </div>
                   <div className="text-center w-1/2">
-                    <span className="block font-bold text-brand-dark mb-1">*الفئة</span>
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الفئة</span></span>
                     <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
                   </div>
                 </div>
               </div>
             </div>
 
-          </div>
-        </div>
-
-        {/* Brand Qamar */}
-        <div className="w-full max-w-6xl px-6 mb-8 mt-12">
-          <div className="flex items-center gap-4 mb-8">
-            <h3 className="text-3xl font-bold text-brand-light border-b-2 border-brand-accent pb-2" style={{ fontFamily: 'var(--font-arabic-logo)' }}>قمر</h3>
-            <div className="h-[2px] bg-brand-light/20 flex-grow rounded-full"></div>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6 mb-6">
-            
             {/* Card 1 */}
             <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl flex flex-col h-full">
               <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2 flex-shrink-0">
-                <img src={qamarProduct1} alt="Qamar Product 1" className="w-full h-full object-contain rounded-xl" />
+                <img src={quloobProduct1} alt="Quloob Product 1" className="w-full h-full object-contain rounded-xl" />
               </div>
               <div className="p-5 flex flex-col flex-grow border-t border-[#e6dac3] bg-brand-card" dir="rtl">
-                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>لب سوبر</h3>
+                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>بسكويت لوتس</h3>
                 
                 <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">متاح كرتونة 6*12 كيس</span></p>
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">متاح كرتونة 6*24 كيس + عرض 2 كشكول داخل الكرتونة وكراسة داخل كل كيس 24 قطعة</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">افتح كيس قلوب واكسب نقدية كتير</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">عرض كشكول في كل كرتونة وكراسة في كل كيس</span></p>
                 </div>
 
-                <div className="mt-auto flex justify-center items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
-                  <div className="text-center w-full">
-                    <span className="block font-bold text-brand-dark mb-1">*الفئة</span>
-                    <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
+                <div className="mt-auto flex justify-between items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
+                  <div className="text-center w-1/2 border-l border-[#e6dac3]">
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الوزن</span></span>
+                    <span className="text-brand-accent font-medium">60 جرام</span>
                   </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Card 2 */}
-            <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl flex flex-col h-full">
-              <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2 flex-shrink-0">
-                <img src={qamarProduct2} alt="Qamar Product 2" className="w-full h-full object-contain rounded-xl" />
-              </div>
-              <div className="p-5 flex flex-col flex-grow border-t border-[#e6dac3] bg-brand-card" dir="rtl">
-                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>لب عباد</h3>
-                
-                <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">متاح كرتونة 6*12 كيس</span></p>
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">متاح كرتونة 6*24 كيس + عرض 2 كشكول داخل الكرتونة وكراسة داخل كل كيس 24 قطعة</span></p>
-                </div>
-
-                <div className="mt-auto flex justify-center items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
-                  <div className="text-center w-full">
-                    <span className="block font-bold text-brand-dark mb-1">*الفئة</span>
-                    <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Card 5 */}
-            <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl flex flex-col h-full">
-              <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2 flex-shrink-0">
-                <img src={qamarProduct5} alt="Qamar Product 5" className="w-full h-full object-contain rounded-xl" />
-              </div>
-              <div className="p-5 flex flex-col flex-grow border-t border-[#e6dac3] bg-brand-card" dir="rtl">
-                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>لب سوبر بالجبنه</h3>
-                
-                <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">متاح كرتونة 6*12 كيس</span></p>
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">متاح كرتونة 6*24 كيس + عرض 2 كشكول داخل الكرتونة وكراسة داخل كل كيس 24 قطعة</span></p>
-                </div>
-
-                <div className="mt-auto flex justify-center items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
-                  <div className="text-center w-full">
-                    <span className="block font-bold text-brand-dark mb-1">*الفئة</span>
-                    <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Card 6 */}
-            <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl flex flex-col h-full">
-              <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2 flex-shrink-0">
-                <img src={qamarProduct6} alt="Qamar Product 6" className="w-full h-full object-contain rounded-xl" />
-              </div>
-              <div className="p-5 flex flex-col flex-grow border-t border-[#e6dac3] bg-brand-card" dir="rtl">
-                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>لب سوبر بالكاتشب</h3>
-                
-                <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">متاح كرتونة 6*12 كيس</span></p>
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">متاح كرتونة 6*24 كيس + عرض 2 كشكول داخل الكرتونة وكراسة داخل كل كيس 24 قطعة</span></p>
-                </div>
-
-                <div className="mt-auto flex justify-center items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
-                  <div className="text-center w-full">
-                    <span className="block font-bold text-brand-dark mb-1">*الفئة</span>
-                    <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-6 lg:px-[12.5%] mx-auto">
-
-            {/* Card 7 */}
-            <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl flex flex-col h-full">
-              <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2 flex-shrink-0">
-                <img src={qamarProduct7} alt="Qamar Product 7" className="w-full h-full object-contain rounded-xl" />
-              </div>
-              <div className="p-5 flex flex-col flex-grow border-t border-[#e6dac3] bg-brand-card" dir="rtl">
-                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>لب سوبر شطه وليمون</h3>
-                
-                <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">متاح كرتونة 6*12 كيس</span></p>
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">متاح كرتونة 6*24 كيس + عرض 2 كشكول داخل الكرتونة وكراسة داخل كل كيس 24 قطعة</span></p>
-                </div>
-
-                <div className="mt-auto flex justify-center items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
-                  <div className="text-center w-full">
-                    <span className="block font-bold text-brand-dark mb-1">*الفئة</span>
-                    <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Card 3 */}
-            <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl flex flex-col h-full">
-              <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2 flex-shrink-0">
-                <img src={qamarProduct3} alt="Qamar Product 3" className="w-full h-full object-contain rounded-xl" />
-              </div>
-              <div className="p-5 flex flex-col flex-grow border-t border-[#e6dac3] bg-brand-card" dir="rtl">
-                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>معمول ساده بالتمر</h3>
-                
-                <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">قطعة واحدة كفيلة تسد جوعك وتسندك في يومك</span></p>
-                </div>
-
-                <div className="mt-auto flex justify-center items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
-                  <div className="text-center w-full">
-                    <span className="block font-bold text-brand-dark mb-1">*الفئة</span>
-                    <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Card 4 */}
-            <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl flex flex-col h-full">
-              <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2 flex-shrink-0">
-                <img src={qamarProduct4} alt="Qamar Product 4" className="w-full h-full object-contain rounded-xl" />
-              </div>
-              <div className="p-5 flex flex-col flex-grow border-t border-[#e6dac3] bg-brand-card" dir="rtl">
-                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>ومعمول كاكاو بالتمر</h3>
-                
-                <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">قطعة واحدة كفيلة تسد جوعك وتسندك في يومك</span></p>
-                </div>
-
-                <div className="mt-auto flex justify-center items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
-                  <div className="text-center w-full">
-                    <span className="block font-bold text-brand-dark mb-1">*الفئة</span>
+                  <div className="text-center w-1/2">
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الفئة</span></span>
                     <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
                   </div>
                 </div>
@@ -637,32 +611,6 @@ function Home() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-6 max-w-3xl mx-auto">
             
-            {/* Card 1 */}
-            <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl flex flex-col h-full">
-              <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2 flex-shrink-0">
-                <img src={jawaherProduct1} alt="Jawaher Product 1" className="w-full h-full object-contain rounded-xl" />
-              </div>
-              <div className="p-5 flex flex-col flex-grow border-t border-[#e6dac3] bg-brand-card" dir="rtl">
-                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>شعريه مقليه بطعم الفلفل الحار</h3>
-                
-                <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">افتح كيس جواهر واكسب نقدية كتير</span></p>
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">عرض كشكول في كل كرتونة وكراسة في كل كيس</span></p>
-                </div>
-
-                <div className="mt-auto flex justify-between items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
-                  <div className="text-center w-1/2 border-l border-[#e6dac3]">
-                    <span className="block font-bold text-brand-dark mb-1">*الوزن</span>
-                    <span className="text-brand-accent font-medium">60 جرام</span>
-                  </div>
-                  <div className="text-center w-1/2">
-                    <span className="block font-bold text-brand-dark mb-1">*الفئة</span>
-                    <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
             {/* Card 2 */}
             <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl flex flex-col h-full">
               <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2 flex-shrink-0">
@@ -672,17 +620,43 @@ function Home() {
                 <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>شعريه مقليه بطعم الجبنه</h3>
                 
                 <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">افتح كيس جواهر واكسب نقدية كتير</span></p>
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">عرض كشكول في كل كرتونة وكراسة في كل كيس</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">افتح كيس جواهر واكسب نقدية كتير</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">عرض كشكول في كل كرتونة وكراسة في كل كيس</span></p>
                 </div>
 
                 <div className="mt-auto flex justify-between items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
                   <div className="text-center w-1/2 border-l border-[#e6dac3]">
-                    <span className="block font-bold text-brand-dark mb-1">*الوزن</span>
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الوزن</span></span>
                     <span className="text-brand-accent font-medium">60 جرام</span>
                   </div>
                   <div className="text-center w-1/2">
-                    <span className="block font-bold text-brand-dark mb-1">*الفئة</span>
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الفئة</span></span>
+                    <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Card 1 */}
+            <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl flex flex-col h-full">
+              <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2 flex-shrink-0">
+                <img src={jawaherProduct1} alt="Jawaher Product 1" className="w-full h-full object-contain rounded-xl" />
+              </div>
+              <div className="p-5 flex flex-col flex-grow border-t border-[#e6dac3] bg-brand-card" dir="rtl">
+                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>شعريه مقليه بطعم الفلفل الحار</h3>
+                
+                <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">افتح كيس جواهر واكسب نقدية كتير</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">عرض كشكول في كل كرتونة وكراسة في كل كيس</span></p>
+                </div>
+
+                <div className="mt-auto flex justify-between items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
+                  <div className="text-center w-1/2 border-l border-[#e6dac3]">
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الوزن</span></span>
+                    <span className="text-brand-accent font-medium">60 جرام</span>
+                  </div>
+                  <div className="text-center w-1/2">
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الفئة</span></span>
                     <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
                   </div>
                 </div>
@@ -710,17 +684,17 @@ function Home() {
                 <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>لب سوبر</h3>
                 
                 <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">افتح كيس لباليبو واكسب نقدية كتير</span></p>
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">عرض كشكول في كل كرتونة وكراسة في كل كيس</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">افتح كيس لباليبو واكسب نقدية كتير</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">عرض كشكول في كل كرتونة وكراسة في كل كيس</span></p>
                 </div>
 
                 <div className="mt-auto flex justify-between items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
                   <div className="text-center w-1/2 border-l border-[#e6dac3]">
-                    <span className="block font-bold text-brand-dark mb-1">*الوزن</span>
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الوزن</span></span>
                     <span className="text-brand-accent font-medium">60 جرام</span>
                   </div>
                   <div className="text-center w-1/2">
-                    <span className="block font-bold text-brand-dark mb-1">*الفئة</span>
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الفئة</span></span>
                     <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
                   </div>
                 </div>
@@ -736,17 +710,17 @@ function Home() {
                 <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>لب عباد</h3>
                 
                 <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">افتح كيس لباليبو واكسب نقدية كتير</span></p>
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">عرض كشكول في كل كرتونة وكراسة في كل كيس</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">افتح كيس لباليبو واكسب نقدية كتير</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">عرض كشكول في كل كرتونة وكراسة في كل كيس</span></p>
                 </div>
 
                 <div className="mt-auto flex justify-between items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
                   <div className="text-center w-1/2 border-l border-[#e6dac3]">
-                    <span className="block font-bold text-brand-dark mb-1">*الوزن</span>
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الوزن</span></span>
                     <span className="text-brand-accent font-medium">60 جرام</span>
                   </div>
                   <div className="text-center w-1/2">
-                    <span className="block font-bold text-brand-dark mb-1">*الفئة</span>
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الفئة</span></span>
                     <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
                   </div>
                 </div>
@@ -756,30 +730,103 @@ function Home() {
           </div>
         </div>
 
-        {/* Brand Nojoom */}
+        {/* Brand Tamara */}
         <div className="w-full max-w-6xl px-6 mb-8 mt-12">
           <div className="flex items-center gap-4 mb-8">
-            <h3 className="text-3xl font-bold text-brand-light border-b-2 border-brand-accent pb-2" style={{ fontFamily: 'var(--font-arabic-logo)' }}>نجوم</h3>
+            <h3 className="text-3xl font-bold text-brand-light border-b-2 border-brand-accent pb-2" style={{ fontFamily: 'var(--font-arabic-logo)' }}>تمارا</h3>
+            <div className="h-[2px] bg-brand-light/20 flex-grow rounded-full"></div>
+          </div>
+          <div className="grid grid-cols-1 gap-6 max-w-sm mx-auto">
+            <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl flex flex-col h-full">
+              <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2 flex-shrink-0">
+                <img src={tamaraProduct} alt="Tamara Product" className="w-full h-full object-contain rounded-xl" />
+              </div>
+              <div className="p-5 flex flex-col flex-grow border-t border-[#e6dac3] bg-brand-card" dir="rtl">
+                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>تمر هندي</h3>
+                
+                <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">افتح كيس تمارا واكسب نقدية كتير</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">عرض كشكول في كل كرتونة وكراسة في كل كيس</span></p>
+                </div>
+
+                <div className="mt-auto flex justify-between items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
+                  <div className="text-center w-1/2 border-l border-[#e6dac3]">
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الوزن</span></span>
+                    <span className="text-brand-accent font-medium">60 جرام</span>
+                  </div>
+                  <div className="text-center w-1/2">
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الفئة</span></span>
+                    <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Brand Bamboo */}
+        <div className="w-full max-w-6xl px-6 mb-8 mt-12">
+          <div className="flex items-center gap-4 mb-8">
+            <h3 className="text-3xl font-bold text-brand-light border-b-2 border-brand-accent pb-2" style={{ fontFamily: 'var(--font-arabic-logo)' }}>بامبو</h3>
+            <div className="h-[2px] bg-brand-light/20 flex-grow rounded-full"></div>
+          </div>
+          <div className="grid grid-cols-1 gap-6 max-w-sm mx-auto">
+            <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl flex flex-col h-full">
+              <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2 flex-shrink-0">
+                <img src={bambooProduct} alt="Bamboo Product" className="w-full h-full object-contain rounded-xl" />
+              </div>
+              <div className="p-5 flex flex-col flex-grow border-t border-[#e6dac3] bg-brand-card" dir="rtl">
+                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>لبان بامبو</h3>
+                
+                <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">افتح كيس بامبو واكسب نقدية كتير</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">عرض كشكول في كل كرتونة وكراسة في كل كيس</span></p>
+                </div>
+
+                <div className="mt-auto flex justify-between items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
+                  <div className="text-center w-1/2 border-l border-[#e6dac3]">
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الوزن</span></span>
+                    <span className="text-brand-accent font-medium">60 جرام</span>
+                  </div>
+                  <div className="text-center w-1/2">
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الفئة</span></span>
+                    <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Brand Morjan */}
+        <div className="w-full max-w-6xl px-6 mb-8 mt-12">
+          <div className="flex items-center gap-4 mb-8">
+            <h3 className="text-3xl font-bold text-brand-light border-b-2 border-brand-accent pb-2" style={{ fontFamily: 'var(--font-arabic-logo)' }}>مرجان</h3>
             <div className="h-[2px] bg-brand-light/20 flex-grow rounded-full"></div>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-6 max-w-3xl mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-6">
             
             {/* Card 1 */}
-            <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl">
-              <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2">
-                <img src={nojoomProduct1} alt="Nojoom Product 1" className="w-full h-full object-contain rounded-xl" />
+            <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl flex flex-col h-full">
+              <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2 flex-shrink-0">
+                <img src={morjanProduct1} alt="Morjan Product 1" className="w-full h-full object-contain rounded-xl" />
               </div>
-              <div className="p-5 flex flex-col justify-center border-t border-[#e6dac3] bg-brand-card" dir="rtl">
-                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>بسكويت سندوتش محشو شوكلاته</h3>
+              <div className="p-5 flex flex-col flex-grow border-t border-[#e6dac3] bg-brand-card" dir="rtl">
+                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>بسكويت سادة</h3>
                 
                 <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
-                  <p className="flex items-center gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> عدد 6 قطع في الباكو</p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">افتح كيس مرجان واكسب نقدية كتير</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">عرض كشكول في كل كرتونة وكراسة في كل كيس</span></p>
                 </div>
 
-                <div className="flex justify-center items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
-                  <div className="text-center w-full">
-                    <span className="block font-bold text-brand-dark mb-1">*الفئة</span>
+                <div className="mt-auto flex justify-between items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
+                  <div className="text-center w-1/2 border-l border-[#e6dac3]">
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الوزن</span></span>
+                    <span className="text-brand-accent font-medium">60 جرام</span>
+                  </div>
+                  <div className="text-center w-1/2">
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الفئة</span></span>
                     <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
                   </div>
                 </div>
@@ -787,20 +834,51 @@ function Home() {
             </div>
 
             {/* Card 2 */}
-            <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl">
-              <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2">
-                <img src={nojoomProduct2} alt="Nojoom Product 2" className="w-full h-full object-contain rounded-xl" />
+            <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl flex flex-col h-full">
+              <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2 flex-shrink-0">
+                <img src={morjanProduct2} alt="Morjan Product 2" className="w-full h-full object-contain rounded-xl" />
               </div>
-              <div className="p-5 flex flex-col justify-center border-t border-[#e6dac3] bg-brand-card" dir="rtl">
-                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>بسكويت سندوتش محشو كريمة</h3>
+              <div className="p-5 flex flex-col flex-grow border-t border-[#e6dac3] bg-brand-card" dir="rtl">
+                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>بسكويت لوتس</h3>
                 
                 <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
-                  <p className="flex items-center gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> عدد 6 قطع في الباكو</p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">افتح كيس مرجان واكسب نقدية كتير</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">عرض كشكول في كل كرتونة وكراسة في كل كيس</span></p>
                 </div>
 
-                <div className="flex justify-center items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
-                  <div className="text-center w-full">
-                    <span className="block font-bold text-brand-dark mb-1">*الفئة</span>
+                <div className="mt-auto flex justify-between items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
+                  <div className="text-center w-1/2 border-l border-[#e6dac3]">
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الوزن</span></span>
+                    <span className="text-brand-accent font-medium">60 جرام</span>
+                  </div>
+                  <div className="text-center w-1/2">
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الفئة</span></span>
+                    <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Card 3 */}
+            <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl flex flex-col h-full">
+              <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2 flex-shrink-0">
+                <img src={morjanProduct3} alt="Morjan Product 3" className="w-full h-full object-contain rounded-xl" />
+              </div>
+              <div className="p-5 flex flex-col flex-grow border-t border-[#e6dac3] bg-brand-card" dir="rtl">
+                <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>بسكويت كاكاو</h3>
+                
+                <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">افتح كيس مرجان واكسب نقدية كتير</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">عرض كشكول في كل كرتونة وكراسة في كل كيس</span></p>
+                </div>
+
+                <div className="mt-auto flex justify-between items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
+                  <div className="text-center w-1/2 border-l border-[#e6dac3]">
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الوزن</span></span>
+                    <span className="text-brand-accent font-medium">60 جرام</span>
+                  </div>
+                  <div className="text-center w-1/2">
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الفئة</span></span>
                     <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
                   </div>
                 </div>
@@ -808,81 +886,6 @@ function Home() {
             </div>
 
           </div>
-        </div>
-
-        {/* Brands Bamboo & Tamara (Side by Side) */}
-        <div className="w-full max-w-6xl px-6 mb-16 mt-12 grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-12">
-          
-          {/* Brand Bamboo */}
-          <div>
-            <div className="flex items-center gap-4 mb-8">
-              <h3 className="text-3xl font-bold text-brand-light border-b-2 border-brand-accent pb-2" style={{ fontFamily: 'var(--font-arabic-logo)' }}>بامبو</h3>
-              <div className="h-[2px] bg-brand-light/20 flex-grow rounded-full"></div>
-            </div>
-
-            <div className="grid grid-cols-1 gap-6 max-w-sm mx-auto">
-              <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl flex flex-col h-full">
-                <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2 flex-shrink-0">
-                  <img src={bambooProduct} alt="Bamboo Product" className="w-full h-full object-contain rounded-xl" />
-                </div>
-                <div className="p-5 flex flex-col flex-grow border-t border-[#e6dac3] bg-brand-card" dir="rtl">
-                  <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>لبان بامبو</h3>
-                  
-                  <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
-                    <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">افتح كيس بامبو واكسب نقدية كتير</span></p>
-                    <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">عرض كشكول في كل كرتونة وكراسة في كل كيس</span></p>
-                  </div>
-
-                  <div className="mt-auto flex justify-between items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
-                    <div className="text-center w-1/2 border-l border-[#e6dac3]">
-                      <span className="block font-bold text-brand-dark mb-1">*الوزن</span>
-                      <span className="text-brand-accent font-medium">60 جرام</span>
-                    </div>
-                    <div className="text-center w-1/2">
-                      <span className="block font-bold text-brand-dark mb-1">*الفئة</span>
-                      <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          {/* Brand Tamara */}
-          <div>
-            <div className="flex items-center gap-4 mb-8">
-              <h3 className="text-3xl font-bold text-brand-light border-b-2 border-brand-accent pb-2" style={{ fontFamily: 'var(--font-arabic-logo)' }}>تمارا</h3>
-              <div className="h-[2px] bg-brand-light/20 flex-grow rounded-full"></div>
-            </div>
-
-            <div className="grid grid-cols-1 gap-6 max-w-sm mx-auto">
-              <div className="bg-brand-card rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2 hover:shadow-2xl flex flex-col h-full">
-                <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-2 flex-shrink-0">
-                  <img src={tamaraProduct} alt="Tamara Product" className="w-full h-full object-contain rounded-xl" />
-                </div>
-                <div className="p-5 flex flex-col flex-grow border-t border-[#e6dac3] bg-brand-card" dir="rtl">
-                  <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>تمر هندي</h3>
-                  
-                  <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
-                    <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">افتح كيس تمارا واكسب نقدية كتير</span></p>
-                    <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">عرض كشكول في كل كرتونة وكراسة في كل كيس</span></p>
-                  </div>
-
-                  <div className="mt-auto flex justify-between items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
-                    <div className="text-center w-1/2 border-l border-[#e6dac3]">
-                      <span className="block font-bold text-brand-dark mb-1">*الوزن</span>
-                      <span className="text-brand-accent font-medium">60 جرام</span>
-                    </div>
-                    <div className="text-center w-1/2">
-                      <span className="block font-bold text-brand-dark mb-1">*الفئة</span>
-                      <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          
         </div>
 
         {/* Brand Zad */}
@@ -901,12 +904,12 @@ function Home() {
                 <h3 className="font-bold text-2xl mb-4 text-brand-dark text-center" style={{ fontFamily: 'var(--font-arabic-logo)' }}>معمول بالتمر</h3>
                 
                 <div className="space-y-2 mb-6 text-brand-dark font-medium text-[15px]">
-                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold mt-1">-</span> <span className="leading-tight">قطعة واحدة كفيلة تسد جوعك وتسندك في يومك</span></p>
+                  <p className="flex items-start gap-2"><span className="text-brand-accent text-xl leading-none font-bold">-</span> <span className="leading-tight">قطعة واحدة كفيلة تسد جوعك وتسندك في يومك</span></p>
                 </div>
 
                 <div className="mt-auto flex justify-center items-center bg-white p-4 rounded-xl border border-[#e6dac3] shadow-sm text-[15px]">
                   <div className="text-center w-full">
-                    <span className="block font-bold text-brand-dark mb-1">*الفئة</span>
+                    <span className="flex justify-center items-center gap-1 font-bold text-brand-dark mb-1 whitespace-nowrap"><span className="text-brand-accent text-lg font-black">-</span> <span>الفئة</span></span>
                     <span className="text-brand-accent font-medium">5 جنيه مستهلك</span>
                   </div>
                 </div>
