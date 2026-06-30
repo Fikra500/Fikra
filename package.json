@@ -2,7 +2,7 @@
   "name": "fikra",
   "private": true,
   "version": "0.0.0",
-  "homepage": "https://Fikra500.github.io/fikra",
+  "homepage": "https://Fikra500.github.io/Fikra",
   "type": "module",
   "scripts": {
     "predeploy": "npm run build",
